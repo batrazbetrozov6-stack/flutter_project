@@ -1,0 +1,22 @@
+name: fitness_calendar_app
+description: Приложение для планирования тренировок с календарём.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.19.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  calendar_carousel: ^0.1.0-nullsafety.2
+  intl: ^0.17.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/icon.png
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
